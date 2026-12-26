@@ -1,0 +1,54 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 340" width="1080" height="340" role="img" aria-labelledby="title">
+<title id="title">Tanisha Chavan · Software Engineer · Pune, India</title>
+<defs>
+<style>
+@media (prefers-reduced-motion:no-preference){
+.float{animation:hovering 5s ease-in-out infinite}
+.signal{animation:travel 4s linear infinite}
+.star{animation:shine 3s ease-in-out infinite alternate}}
+@keyframes hovering{50%{transform:translateY(-12px)}}
+@keyframes travel{to{stroke-dashoffset:-300}}
+@keyframes shine{to{opacity:.25}}
+</style>
+<radialGradient id="sky" cx="78%" cy="46%" r="59%"><stop stop-color="#372575"/><stop offset=".56" stop-color="#17163d"/><stop offset="1" stop-color="#090c20"/></radialGradient>
+<linearGradient id="edge"><stop stop-color="#44e8fc"/><stop offset=".1" stop-color="#2467ce"/><stop offset=".46" stop-color="#6533cc"/><stop offset=".5" stop-color="#c797ff"/><stop offset=".54" stop-color="#7038bf"/><stop offset=".93" stop-color="#331e89"/><stop offset="1" stop-color="#f491fc"/></linearGradient>
+<linearGradient id="glass" x2="1" y2=".5"><stop stop-color="#63fffd"/><stop offset=".48" stop-color="#5171ef"/><stop offset="1" stop-color="#ba5efa"/></linearGradient>
+<linearGradient id="ink"><stop stop-color="#6ef5ff"/><stop offset="1" stop-color="#c79aff"/></linearGradient>
+<pattern id="grid" width="88" height="44" patternUnits="userSpaceOnUse"><path d="M0 22 44 0 88 22 44 44Z" fill="none" stroke="#938cfc" stroke-opacity=".14"/></pattern>
+<linearGradient id="fade"><stop stop-color="#090c20"/><stop offset=".5" stop-color="#090c20" stop-opacity="0"/></linearGradient>
+<filter id="blur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="6"/></filter>
+<path id="tile" d="M-140 -6 -12 -70 Q0 -76 12 -70 L140 -6 Q152 0 140 6 L12 70 Q0 76 -12 70 L-140 6 Q-152 0 -140 -6Z"/>
+<g id="layer">
+<path d="M-146 0V15 Q-146 19 -140 22 L-12 86 Q0 92 12 86 L140 22 Q146 19 146 15 V0Z" fill="url(#edge)" stroke="#b087ff"/>
+<use xlink:href="#tile" fill="#171741" stroke="url(#glass)" stroke-width="2"/>
+<use xlink:href="#tile" transform="scale(.9)" fill="#312270" stroke="#8563fb"/>
+<path d="M-119 23l28 14m6 3 5 2.5m6 3 5 2.5" stroke="#99ffff" stroke-width="3" stroke-linecap="round"/>
+</g>
+<path id="wire" d="M-70 42 -193 103H-279L-360 144 M70 42 194 104H263 M105 20 191 63H239L310 98 M-105 20 -191 63H-240L-300 93 M-128 -9 -250 -70H-305 M128 -9 250 -70H320"/>
+<path id="spark" d="M0 -11Q1 -1 9 0Q1 1 0 11Q-1 1 -9 0Q-1 -1 0 -11" fill="#c6ffff"/>
+</defs>
+<rect width="1080" height="340" fill="url(#sky)"/>
+<path fill="url(#grid)" d="M385 0H1080V340H385Z"/>
+<path fill="url(#fade)" d="M385 0H1080V340H385Z"/>
+<g transform="translate(821 204)">
+<g fill="none" stroke-linejoin="round">
+<use xlink:href="#wire" stroke="#6357b2" stroke-width="1.5"/>
+<use xlink:href="#wire" class="signal" stroke="#77faff" stroke-width="2.5" stroke-dasharray="16 284"/>
+</g>
+<use xlink:href="#tile" y="30" fill="#7543fd" filter="url(#blur)"/>
+<use xlink:href="#layer"/>
+<use xlink:href="#layer" y="-34"/>
+<g class="float">
+<g transform="translate(0 -85)">
+<use xlink:href="#layer"/>
+<use xlink:href="#tile" fill="url(#glass)" stroke="#e2faff" stroke-width="2"/>
+<use xlink:href="#tile" transform="scale(.91)" fill="#34207c" fill-opacity=".38" stroke="#afffff"/>
+<path d="M-42 -17 -76 0 -42 17 M42 -17 76 0 42 17 M16 -26 -16 26" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</g></g>
+<g class="star"><use xlink:href="#spark" x="-173" y="-128"/><use xlink:href="#spark" x="174" y="-42"/><use xlink:href="#spark" x="99" y="-158"/><use xlink:href="#spark" x="-202" y="9"/></g>
+</g>
+<g font-family="Arial, sans-serif" fill="#f7f7ff">
+<g font-family="monospace" font-size="16" letter-spacing="3" fill="#82f5ff"><circle cx="66" cy="56" r="5"/><text x="86" y="62">PUNE, INDIA</text></g>
+<g font-size="92" font-weight="800" letter-spacing="-4"><text x="55" y="150">Tanisha</text><text x="55" y="235" fill="url(#ink)">Chavan</text></g>
+<text x="61" y="293" font-size="24" letter-spacing="1" fill="#d7daff">Software Engineer</text>
+</g></svg>
