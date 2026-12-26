@@ -16,13 +16,7 @@ I study Computer Engineering at **Cummins College of Engineering for Women, Pune
 
 One question behind my banking chatbot was **“Can someone use this without looking at the screen?”** That led me to work on voice commands in Hindi and English, spoken replies, and screen reader support.
 
-## Selected projects
-
-| Project | What you can do |
-| :--- | :--- |
-| [Banking Chatbot](https://github.com/Tanisha0708/banking-chatbot) | Navigate by voice, switch between pages, and hear the chatbot’s replies aloud. |
-| [EligibleIQ](https://github.com/Tanisha0708/EligibleIQ) | Check which opportunities match your profile and keep track of applications and deadlines. |
-| [NrityaNaad](https://github.com/Tanisha0708/Nritya-Naad) | Explore Indian classical dance, ragas, and music theory through 16 interactive modules. |
+[Explore the Banking Chatbot on GitHub](https://github.com/Tanisha0708/banking-chatbot)
 
 ## Coding activity
 
