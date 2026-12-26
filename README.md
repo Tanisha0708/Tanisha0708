@@ -3,6 +3,7 @@
 <p align="center">
   <a href="https://linkedin.com/in/tanisha-chavan-74660b298">LinkedIn</a> ·
   <a href="mailto:tanishachavan18@gmail.com">Email</a> ·
+  <a href="https://codolio.com/profile/Tanisha@1234">Codolio</a> ·
   <a href="https://leetcode.com/tan_isha0708/">LeetCode</a> ·
   <a href="https://www.hackerrank.com/tanishachavan18">HackerRank</a> ·
   <a href="https://twitter.com/tanisha33354532">X</a> ·
@@ -22,6 +23,12 @@ One question behind my banking chatbot was **“Can someone use this without loo
 | [Banking Chatbot](https://github.com/Tanisha0708/banking-chatbot) | Navigate by voice, switch between pages, and hear the chatbot’s replies aloud. |
 | [EligibleIQ](https://github.com/Tanisha0708/EligibleIQ) | Check which opportunities match your profile and keep track of applications and deadlines. |
 | [NrityaNaad](https://github.com/Tanisha0708/Nritya-Naad) | Explore Indian classical dance, ragas, and music theory through 16 interactive modules. |
+
+## Coding activity
+
+<a href="https://codolio.com/profile/Tanisha@1234"><img src="https://raw.githubusercontent.com/Tanisha0708/Tanisha0708/main/assets/codolio.svg" width="100%" alt="Codolio snapshot — 459 questions solved, 135 active days, 24-day best streak. Daily submissions in 2025 — July 259, August 148, September 38."></a>
+
+[View my live Codolio dashboard ↗](https://codolio.com/profile/Tanisha@1234) · Snapshot taken 27 Dec 2026
 
 ## Beyond the repos
 
